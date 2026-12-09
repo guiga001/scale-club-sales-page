@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Landing page is one route (src/routes/index.tsx) composed of section components in src/components/scale/; sections are hash anchors on the same page — it is a single sales page.
+- Plan prices and Cakto links live only in src/components/scale/data.ts — single source of truth.
+- Analytics: call track() from src/lib/analytics.ts; it pushes to window.dataLayer only after cookie consent — keeps measurement privacy-compliant and tag-manager-agnostic.
